@@ -7,7 +7,7 @@
 LEFT_PINS = (0, 1)
 RIGHT_PINS = (2, 3)
 LEFT_INVERT = True
-RIGHT_INVERT = True
+RIGHT_INVERT = False 
 PWM_FREQ = 1000
 
 # Lowest duty that turns each wheel on the floor (bringup b.deadband()).
